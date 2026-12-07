@@ -8,9 +8,10 @@
 
 <div>
   <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" />
-  -mistrbabir@gmail.com
-  <p><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></p>
   -@Vromyaris
+  <p><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  -mistrbabir@gmail.com</p>
+  
 </div>
 
 
