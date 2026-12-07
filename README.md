@@ -4,7 +4,7 @@
 
 <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
 
-![](https://komarev.com/ghpvc/?username=your-github-username&style=flat-square)
+![](https://komarev.com/ghpvc/?username=BABIRdev&style=flat-square)
 
 <h1 align="center">👋 Привет, я Максим!</h1>
 <p align="center">Студент, начинающий Developer из Санкт-Петербурга</p>
