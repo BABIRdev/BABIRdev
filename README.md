@@ -6,10 +6,13 @@
   <img width="480" height="270" alt="china guy" src="https://github.com/user-attachments/assets/86e614dd-9f6f-436d-914d-6ca4c5deee40" />
 </p>
 
+<div>
+  <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" />
+  -mistrbabir@gmail.com
+  <p><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></p>
+  -@Vromyaris
+</div>
 
-<img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" />
-
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
 
 <h1 align="center">👋 Привет, я Максим!</h1>
 <p align="center">Студент, начинающий Developer из Санкт-Петербурга</p>
