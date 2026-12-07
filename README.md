@@ -1,6 +1,11 @@
 ![](https://komarev.com/ghpvc/?username=BABIRdev&style=flat-square)
 
-<img width="480" height="270" alt="china guy" src="https://github.com/user-attachments/assets/86e614dd-9f6f-436d-914d-6ca4c5deee40" />
+
+<p align = "center" >
+
+  <img width="480" height="270" alt="china guy" src="https://github.com/user-attachments/assets/86e614dd-9f6f-436d-914d-6ca4c5deee40" />
+</p>
+
 
 <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" />
 
