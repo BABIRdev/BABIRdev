@@ -1,9 +1,9 @@
-
+![](https://komarev.com/ghpvc/?username=BABIRdev&style=flat-square)
 
 
 <p align = "center" >
   <div>
-    ![](https://komarev.com/ghpvc/?username=BABIRdev&style=flat-square)
+    
     <img img width="80%" alt="BackGround" src="https://github.com/user-attachments/assets/7b4bca6e-cb91-4438-8392-b69504ce5d9e" />
   </div>
 </p>
