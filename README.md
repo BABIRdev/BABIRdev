@@ -29,8 +29,8 @@
 
 ### 🚀 Текущие проекты
 * **Blokum** — головоломка с более чем 500 уровнями.
-<img width="200" height="300" alt="BlokumMenu" src="https://github.com/user-attachments/assets/8fb9e19e-e3ec-4543-943a-87ee76a32c30" />
-<img width="200" height="300" alt="BlokumGame" src="https://github.com/user-attachments/assets/8a796b64-28d8-425d-9e3c-017d98beab23" />
+<img width="160" height="300" alt="BlokumMenu" src="https://github.com/user-attachments/assets/8fb9e19e-e3ec-4543-943a-87ee76a32c30" />
+<img width="160" height="300" alt="BlokumGame" src="https://github.com/user-attachments/assets/8a796b64-28d8-425d-9e3c-017d98beab23" />
 
 * **Ezze Baze** — софт для поиска игроков на серверах, полезен на анархиях (до версии 1.20).
 * **Ezze Fishing** — ферма ботов-рыбаков. Позволяет ставить любое количество ботов на автофиш.
