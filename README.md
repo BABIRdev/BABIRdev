@@ -2,7 +2,7 @@
 
 
 <p align = "center" >
-<img width="1299" height="759" alt="BackGround" src="https://github.com/user-attachments/assets/7b4bca6e-cb91-4438-8392-b69504ce5d9e" />
+<img img width="70%" alt="BackGround" src="https://github.com/user-attachments/assets/7b4bca6e-cb91-4438-8392-b69504ce5d9e" />
 
 
 </p>
