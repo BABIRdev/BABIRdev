@@ -3,7 +3,8 @@
 
 <p align = "center" >
   <div style="position: relative; width: 100%;">
-  <img src="https://github.com" width="100%" alt="BackGround" />
+    <img width="100%" alt="BackGround" src="https://github.com/user-attachments/assets/7b45ee9b-2fea-475b-9a25-cef8e921fdcd" />
+
   <img src="https://komarev.com/ghpvc/?username=BABIRdev&style=flat-square" alt="Profile views" style="position: absolute; bottom: 16px; right: 16px;" />
 </div>
 </p>
