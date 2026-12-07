@@ -3,7 +3,7 @@
 <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" />
 
 <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-![](https://komarev.com/ghpvc/?username=BABIRdev)
+![Profile views](https://komarev.com/ghpvc/?username=BABIRdev)
 <h1 align="center">👋 Привет, я Максим!</h1>
 <p align="center">Студент, начинающий Developer из Санкт-Петербурга</p>
 
