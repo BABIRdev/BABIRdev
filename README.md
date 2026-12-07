@@ -2,12 +2,10 @@
 
 
 <p align = "center" >
-  ![](https://komarev.com/ghpvc/?username=BABIRdev&style=flat-square)
-  <div>
-    
-    
-  </div>
-  <img img width="80%" alt="BackGround" src="https://github.com/user-attachments/assets/7b4bca6e-cb91-4438-8392-b69504ce5d9e" />
+  <div style="position: relative; width: 100%;">
+  <img src="https://github.com" width="100%" alt="BackGround" />
+  <img src="https://komarev.com/ghpvc/?username=BABIRdev&style=flat-square" alt="Profile views" style="position: absolute; bottom: 16px; right: 16px;" />
+</div>
 </p>
 
 <div>
