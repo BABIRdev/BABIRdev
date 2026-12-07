@@ -1,16 +1,29 @@
-## Hi there 👋
+<img width="480" height="270" alt="china guy" src="https://github.com/user-attachments/assets/86e614dd-9f6f-436d-914d-6ca4c5deee40" />
 
-<!--
-**BABIRdev/BABIRdev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" />
 
-Here are some ideas to get you started:
+<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<h1 align="center">👋 Привет, я Максим!</h1>
+<p align="center">Студент, начинающий Developer из Санкт-Петербурга</p>
+
+
+---
+
+### 🚀 Текущие проекты
+* **Blokum** — головоломка с более чем 500 уровнями.
+* **Ezze Baze** — софт для поиска игроков на серверах, полезен на анархиях (до версии 1.20).
+* **Ezze Fishing** — ферма ботов-рыбаков. Позволяет ставить любое количество ботов на автофиш.
+
+---
+
+### 🛠 Технический стек
+<img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
+
+<img src="https://img.shields.io/badge/Unity-100000?style=for-the-badge&logo=unity&logoColor=white" />
+
+<img src="https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white" />
+
+
+**Языки программирования:**
+-C#, Python
