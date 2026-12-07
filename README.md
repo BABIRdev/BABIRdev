@@ -3,7 +3,7 @@
 
 <p align = "center" >
 
-  <img width="480" height="270" alt="china guy" src="https://github.com/user-attachments/assets/86e614dd-9f6f-436d-914d-6ca4c5deee40" />
+  <img width="100" height="100" alt="china guy" src="https://github.com/user-attachments/assets/86e614dd-9f6f-436d-914d-6ca4c5deee40" />
 </p>
 
 <div>
