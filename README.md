@@ -1,7 +1,8 @@
-![](https://komarev.com/ghpvc/?username=BABIRdev&style=flat-square)
+
 
 
 <p align = "center" >
+  ![](https://komarev.com/ghpvc/?username=BABIRdev&style=flat-square)
   <div>
     
     
