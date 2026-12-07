@@ -11,9 +11,12 @@
     <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" />
     @Vromyaris 
   </a>
+
+  <a href=»mailto:mistrbabir@gmail.com»>
+    <p><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  mistrbabir@gmail.com <- Отправить письмо</p>
   
-  <p><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  mistrbabir@gmail.com</p>
+  </a>
   
 </div>
 
